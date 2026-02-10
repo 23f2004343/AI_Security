@@ -3,7 +3,7 @@ FROM python:3.9-slim
 WORKDIR /app
 
 # Copy requirements first to leverage Docker cache
-COPY req24.txt .
+COPY requirements.txt .
 RUN pip install --no-cache-dir -r req24.txt
 
 # Copy all application files
